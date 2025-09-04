@@ -1,0 +1,25 @@
+require("@nomicfoundation/hardhat-toolbox");
+require("dotenv").config();
+
+/** @type import('hardhat/config').HardhatUserConfig */
+module.exports = {
+  solidity: "0.8.28",
+  networks: {
+    // Réseau local de développement
+    localhost: {
+      url: "http://127.0.0.1:8545"
+    },
+    // Moonbase Alpha (testnet)
+    moonbase: {
+      url: "https://rpc.api.moonbase.moonbeam.network",
+      chainId: 1287,
+      accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : []
+    }
+  },
+  // Configuration pour la vérification des contrats
+  etherscan: {
+    apiKey: {
+      moonbaseAlpha: process.env.MOONSCAN_API_KEY || ""
+    }
+  }
+};
