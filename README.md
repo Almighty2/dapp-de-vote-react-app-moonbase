@@ -1,7 +1,7 @@
-# ⚡ DApp Hardhat + React.js
+#   DApp Hardhat + React.js
 
 
-## 🚀 Installation et lancement
+##  Installation et lancement
 
 ### 1️⃣ Cloner le dépôt
 ```bash
